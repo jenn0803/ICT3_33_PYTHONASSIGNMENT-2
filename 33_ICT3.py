@@ -4,7 +4,7 @@ class SalaryRestrictionError(Exception):
         super().__init__(message)
 
 
-# Car Class
+
 class Car:
     def __init__(self, brand, model, price, fuel_type, transmission, color):
         self.__brand = brand
@@ -14,7 +14,7 @@ class Car:
         self.__transmission = transmission
         self.__color = color
 
-    # Encapsulation: Getters
+
     def get_model(self):
         return self.__model
 
@@ -32,7 +32,7 @@ class Car:
         }
 
 
-# Showroom Class
+
 class Showroom:
     def __init__(self):
         self.inventory = []
@@ -73,11 +73,11 @@ class Showroom:
         print(f"\nCar '{car.get_model()}' added to showroom inventory.")
 
 
-# Menu-Driven Program
+
 def main():
     showroom = Showroom()
 
-    # Adding some cars initially
+
     showroom.buy_car(Car("Toyota", "Fortuner", 3500000, "Diesel", "Automatic", "White"))
     showroom.buy_car(Car("Honda", "City", 1200000, "Petrol", "Manual", "Red"))
     showroom.buy_car(Car("Hyundai", "Creta", 1500000, "Diesel", "Automatic", "Black"))
